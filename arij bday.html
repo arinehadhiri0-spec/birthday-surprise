@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Birthday Surprise 💖</title>
+<link rel="stylesheet" href="arij.css">
+</head>
+<body>
+
+
+<div class="container" id="questionBox">
+    <h1>Guess whose birthday is today? 🎀</h1>
+    <button class="good" onclick="showSurprise()">Arrouja el mezyana 😍</button>
+    <button class="bad" id="noBtn">No one 😒</button>
+</div>
+
+<!-- ===== Surprise Box ===== -->
+<div class="container hidden" id="surpriseBox">
+    <h1 class="title">Happy Birthday 🎂✨</h1>
+
+    <p class="message">
+Happy Birthday to my lovely sisterrrr ❤️ <br><br>
+I’m so happy your birthday is here because it gives me the perfect reason to remind you how special you are to me. <br><br>
+From our funny Monday Malawi moments, to our crazy trips to the thrift shops looking for cool outfits and laughing at everything… every memory with you is my favorite. <br><br>
+I love our crazy vibes. <br>
+Our loud laughs. <br>
+Our random talks. <br>
+Our silly jokes that only we understand. <br>
+We can turn a normal day into something unforgettable. <br><br>
+You are not just my friend. <br>
+You are my safe place, my partner in crime, and the person who makes everything more fun. <br><br>
+Thank you for always being there for me. <br>
+I’m so lucky to have you in my life. <br><br>
+I hope this year brings you happiness, success, and everything you dream of. <br><br>
+And I promise we will keep making more crazy memories together ❤️✨ <br><br>
+Happy Birthday my favorite person ❤❤❤❤❤❤❤
+    </p>
+
+    <!-- ===== Gallery Images ===== -->
+    <div class="images">
+        <img src="../Downloads/IMG_20240323_004352_707.jpg" alt="Bestie 1">
+        <img src="../Downloads/IMG_20240323_004428_099.jpg" alt="Bestie 2">
+        <img src="../Downloads/IMG_20240323_004358_193.jpg" alt="Bestie 3">
+    </div>
+
+    <!-- ===== Music ===== -->
+    <audio id="birthdaySong" loop>
+        <source src="../Downloads/🎈 Happy Happy Birthday! 🎂 I Wish You a Very Very Happy Birthday!!! - Happy Birthday World.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+<!-- ===== No One Box ===== -->
+<div class="container hidden" id="noOneBox">
+    <h1>Oops! 😅</h1>
+    <p>Looks like you need to try again… 💖</p>
+    <img src="../Downloads/74b13e3abb3db6572c7734ab472af935.jpg" alt="Try Again">
+    <button class="good" onclick="backToQuestion()">Arj3i w enzi aala lokhra</button>
+</div>
+
+<!-- ===== JS ===== -->
+<script src="le18fev.js"></script>
+</body>
+</html>
